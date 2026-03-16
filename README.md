@@ -82,5 +82,3 @@ python human_segmentation.py --input input --output output --model model\yolov8l
 - 如果姿态估计失败，可能是图像中人体过小、遮挡严重或光照不足。
 
 ---
-
-如需进一步增强分割精度（更细的人体部位 / 多人支持 / 关键点稳定性），请告诉我，我可以协助你改进算法。
